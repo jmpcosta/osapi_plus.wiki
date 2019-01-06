@@ -7,6 +7,9 @@ The API is intended to give C++ developers the ability to create multi-platform 
 # Difference from the OSAPI and OSAPI Plus projects
 The difference between this project and the OSAPI C version is that the C++ version provides easier/natural interfaces to the available services for C++ client programs. The project also provides a multi-configuration support that can be used for (among other things) the parametrization of the system services interfaces.
 
+# Current status
+The project is still in the concept phase.
+
 # Supported platforms
 Despite the fact that the target is multi-platform support, the first (and only for the moment) supported platform is Linux. Other platforms are to be added latter.
 
