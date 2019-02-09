@@ -38,6 +38,8 @@ The resulting library (`libosapi++.so`) is placed in the Release directory.
 # API documentation
 The API documentation is still under development and will be placed under the project **docs** folder.
 
+The detailed description for the project is [here](https://jmpcosta.github.io/osapi_plus).
+
 # Supported baselines
 The support of different OS types and versions by the library is only limited by what is provided by the OS Wrapper API of the OSAPI (C) library. Check this last one for this information.
 
